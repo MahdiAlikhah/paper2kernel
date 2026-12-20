@@ -1,0 +1,12 @@
+[project]
+name = "paper2kernel"
+version = "0.2.0"
+description = "Turn a paper into a minimal Python kernel, with verification that does not ask the model to grade itself"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Mahdi Alikhah" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

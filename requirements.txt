@@ -1,0 +1,9 @@
+langchain==1.5.2
+langchain-core==1.9.1
+langchain-openai==1.8.7
+langgraph==1.2.25
+gradio==6.33.0
+pytest==9.2.0
+hypothesis==6.170.29
+pypdf==7.3.0
+numpy

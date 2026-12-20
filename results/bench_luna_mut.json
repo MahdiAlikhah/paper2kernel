@@ -1,0 +1,611 @@
+[
+  {
+    "ref": "1706.03762",
+    "field": "deep learning",
+    "title": "Attention Is All You Need",
+    "attempts": 5,
+    "elapsed": 196.6,
+    "tokens": 42166,
+    "run_dir": "transformer_attention_components_1796644995",
+    "api": "4/4",
+    "api_ok": true,
+    "demo": true,
+    "demo_applicable": true,
+    "tests": "9/10",
+    "n_passing": 9,
+    "n_total": 10,
+    "want": 7,
+    "coverage": 1.43,
+    "coverage_ok": true,
+    "all_green": false
+  },
+  {
+    "ref": "1406.2661",
+    "field": "adversarial ML",
+    "title": "Generative Adversarial Networks",
+    "attempts": 1,
+    "elapsed": 67.8,
+    "tokens": 15891,
+    "run_dir": "generative_adversarial_nets_gan_minibatch_training_1796645063",
+    "api": "3/3",
+    "api_ok": true,
+    "demo": true,
+    "demo_applicable": true,
+    "tests": "8/8",
+    "n_passing": 8,
+    "n_total": 8,
+    "want": 6,
+    "coverage": 1.33,
+    "coverage_ok": true,
+    "all_green": true,
+    "mutation": {
+      "scored": true,
+      "baseline": "passed",
+      "baseline_passed": 8,
+      "baseline_skipped": 0,
+      "n_tests": 8,
+      "sites_total": 35,
+      "sites_core": 15,
+      "sites_guard": 20,
+      "cap": 24,
+      "mutation_core": {
+        "run": 15,
+        "killed": 11,
+        "survived": 4,
+        "timeouts": 0,
+        "rate": 0.733,
+        "ci95": [
+          0.48,
+          0.891
+        ]
+      },
+      "mutation_guard": {
+        "run": 9,
+        "killed": 6,
+        "survived": 3,
+        "timeouts": 0,
+        "rate": 0.667,
+        "ci95": [
+          0.354,
+          0.879
+        ]
+      },
+      "mutation_all": {
+        "run": 24,
+        "killed": 17,
+        "survived": 7,
+        "timeouts": 0,
+        "rate": 0.708,
+        "ci95": [
+          0.508,
+          0.851
+        ]
+      },
+      "survivors": [
+        {
+          "operator": "BOR",
+          "line": 59,
+          "guard": false,
+          "segment": "hasattr(distribution, \"sample\") and callable(distribution.sample)",
+          "result": "survived"
+        },
+        {
+          "operator": "UOI",
+          "line": 43,
+          "guard": false,
+          "segment": "-math.inf",
+          "result": "survived"
+        },
+        {
+          "operator": "CRP",
+          "line": 43,
+          "guard": false,
+          "segment": "1",
+          "result": "survived"
+        },
+        {
+          "operator": "UOI",
+          "line": 34,
+          "guard": false,
+          "segment": "-math.inf",
+          "result": "survived"
+        },
+        {
+          "operator": "BOR",
+          "line": 6,
+          "guard": true,
+          "segment": "p_data < 0 or p_g < 0",
+          "result": "survived"
+        },
+        {
+          "operator": "CRP",
+          "line": 77,
+          "guard": true,
+          "segment": "0",
+          "result": "survived"
+        },
+        {
+          "operator": "BOR",
+          "line": 77,
+          "guard": true,
+          "segment": "k < 0 or m < 0 or num_iterations < 0",
+          "result": "survived"
+        }
+      ],
+      "elapsed_s": 44.0,
+      "run_dir": "generative_adversarial_nets_gan_minibatch_training_1796645063"
+    },
+    "mutation_core": 0.733,
+    "mutation_core_killed": 11,
+    "mutation_core_scored": 15,
+    "baseline_skipped": 0
+  },
+  {
+    "ref": "1301.3781",
+    "field": "NLP",
+    "title": "Efficient Estimation of Word Representations in Vector Space",
+    "attempts": 5,
+    "elapsed": 254.8,
+    "tokens": 47728,
+    "run_dir": "continuous_bag_of_words_cbow_and_continuous_skip_gram_word_vector_training_1796645317",
+    "api": "3/3",
+    "api_ok": true,
+    "demo": true,
+    "demo_applicable": true,
+    "tests": "6/7",
+    "n_passing": 6,
+    "n_total": 7,
+    "want": 8,
+    "coverage": 0.88,
+    "coverage_ok": false,
+    "all_green": false
+  },
+  {
+    "ref": "1409.0473",
+    "field": "sequence models",
+    "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+    "attempts": 5,
+    "elapsed": 212.7,
+    "tokens": 39956,
+    "run_dir": "rnnsearch_1796645530",
+    "api": "3/3",
+    "api_ok": true,
+    "demo": true,
+    "demo_applicable": true,
+    "tests": "10/11",
+    "n_passing": 10,
+    "n_total": 11,
+    "want": 7,
+    "coverage": 1.57,
+    "coverage_ok": true,
+    "all_green": false
+  },
+  {
+    "ref": "1512.03385",
+    "field": "computer vision",
+    "title": "Deep Residual Learning for Image Recognition",
+    "attempts": 5,
+    "elapsed": 148.6,
+    "tokens": 41469,
+    "run_dir": "deep_residual_learning_residual_block_1796645679",
+    "api": "1/1",
+    "api_ok": true,
+    "demo": true,
+    "demo_applicable": true,
+    "tests": "11/12",
+    "n_passing": 11,
+    "n_total": 12,
+    "want": 6,
+    "coverage": 2.0,
+    "coverage_ok": true,
+    "all_green": false
+  },
+  {
+    "ref": "1312.6114",
+    "field": "probabilistic ML",
+    "title": "Auto-Encoding Variational Bayes",
+    "attempts": 5,
+    "elapsed": 222.3,
+    "tokens": 53570,
+    "run_dir": "auto_encoding_variational_bayes_aevb_stochastic_gradient_variational_bayes_sgvb_1796645901",
+    "api": "5/5",
+    "api_ok": true,
+    "demo": true,
+    "demo_applicable": true,
+    "tests": "7/10",
+    "n_passing": 7,
+    "n_total": 10,
+    "want": 8,
+    "coverage": 1.25,
+    "coverage_ok": true,
+    "all_green": false
+  },
+  {
+    "ref": "1207.0580",
+    "field": "regularisation",
+    "title": "Improving neural networks by preventing co-adaptation of feature detectors",
+    "attempts": 1,
+    "elapsed": 61.0,
+    "tokens": 14421,
+    "run_dir": "dropout_1796645962",
+    "api": "3/3",
+    "api_ok": true,
+    "demo": true,
+    "demo_applicable": true,
+    "tests": "8/8",
+    "n_passing": 8,
+    "n_total": 8,
+    "want": 7,
+    "coverage": 1.14,
+    "coverage_ok": true,
+    "all_green": true,
+    "mutation": {
+      "scored": true,
+      "baseline": "passed",
+      "baseline_passed": 8,
+      "baseline_skipped": 0,
+      "n_tests": 8,
+      "sites_total": 26,
+      "sites_core": 24,
+      "sites_guard": 2,
+      "cap": 24,
+      "mutation_core": {
+        "run": 24,
+        "killed": 9,
+        "survived": 15,
+        "timeouts": 0,
+        "rate": 0.375,
+        "ci95": [
+          0.212,
+          0.573
+        ]
+      },
+      "mutation_guard": {
+        "run": 0,
+        "killed": 0,
+        "survived": 0,
+        "timeouts": 0,
+        "rate": null,
+        "ci95": null
+      },
+      "mutation_all": {
+        "run": 24,
+        "killed": 9,
+        "survived": 15,
+        "timeouts": 0,
+        "rate": 0.375,
+        "ci95": [
+          0.212,
+          0.573
+        ]
+      },
+      "survivors": [
+        {
+          "operator": "AOR",
+          "line": 21,
+          "guard": false,
+          "segment": "1.0 - probability",
+          "result": "survived"
+        },
+        {
+          "operator": "BOR",
+          "line": 33,
+          "guard": false,
+          "segment": "outgoing and isinstance(outgoing[0], list) and len(outgoing[0]) == len(hidden)",
+          "result": "survived"
+        },
+        {
+          "operator": "CRP",
+          "line": 76,
+          "guard": false,
+          "segment": "0",
+          "result": "survived"
+        },
+        {
+          "operator": "ROR",
+          "line": 33,
+          "guard": false,
+          "segment": "len(outgoing[0]) == len(hidden)",
+          "result": "survived"
+        },
+        {
+          "operator": "CRP",
+          "line": 33,
+          "guard": false,
+          "segment": "0",
+          "result": "survived"
+        },
+        {
+          "operator": "ROR",
+          "line": 35,
+          "guard": false,
+          "segment": "len(outgoing) == len(hidden)",
+          "result": "survived"
+        },
+        {
+          "operator": "CRP",
+          "line": 19,
+          "guard": false,
+          "segment": "0.0",
+          "result": "survived"
+        },
+        {
+          "operator": "CRP",
+          "line": 33,
+          "guard": false,
+          "segment": "0",
+          "result": "survived"
+        },
+        {
+          "operator": "ROR",
+          "line": 16,
+          "guard": false,
+          "segment": "probability <= 0",
+          "result": "survived"
+        },
+        {
+          "operator": "CRP",
+          "line": 18,
+          "guard": false,
+          "segment": "1",
+          "result": "survived"
+        },
+        {
+          "operator": "ROR",
+          "line": 28,
+          "guard": false,
+          "segment": "random.random() < keep_probability",
+          "result": "survived"
+        },
+        {
+          "operator": "CRP",
+          "line": 21,
+          "guard": false,
+          "segment": "1.0",
+          "result": "survived"
+        },
+        {
+          "operator": "ROR",
+          "line": 18,
+          "guard": false,
+          "segment": "probability >= 1",
+          "result": "survived"
+        },
+        {
+          "operator": "CRP",
+          "line": 16,
+          "guard": false,
+          "segment": "0",
+          "result": "survived"
+        },
+        {
+          "operator": "ROR",
+          "line": 24,
+          "guard": false,
+          "segment": "random.random() < keep_probability",
+          "result": "survived"
+        }
+      ],
+      "elapsed_s": 55.3,
+      "run_dir": "dropout_1796645962"
+    },
+    "mutation_core": 0.375,
+    "mutation_core_killed": 9,
+    "mutation_core_scored": 24,
+    "baseline_skipped": 0
+  },
+  {
+    "ref": "1607.06450",
+    "field": "optimisation",
+    "title": "Layer Normalization",
+    "attempts": 5,
+    "elapsed": 180.6,
+    "tokens": 47321,
+    "run_dir": "layer_normalization_1796646143",
+    "api": "2/2",
+    "api_ok": true,
+    "demo": false,
+    "demo_applicable": true,
+    "tests": "7/10",
+    "n_passing": 7,
+    "n_total": 10,
+    "want": 5,
+    "coverage": 2.0,
+    "coverage_ok": true,
+    "all_green": false
+  },
+  {
+    "ref": "1904.09237",
+    "field": "optimisation",
+    "title": "On the Convergence of Adam and Beyond",
+    "attempts": 3,
+    "elapsed": 128.5,
+    "tokens": 34629,
+    "run_dir": "amsgrad_1796646271",
+    "api": "3/3",
+    "api_ok": true,
+    "demo": true,
+    "demo_applicable": true,
+    "tests": "7/7",
+    "n_passing": 7,
+    "n_total": 7,
+    "want": 6,
+    "coverage": 1.17,
+    "coverage_ok": true,
+    "all_green": true,
+    "mutation": {
+      "scored": true,
+      "baseline": "passed",
+      "baseline_passed": 7,
+      "baseline_skipped": 0,
+      "n_tests": 7,
+      "sites_total": 44,
+      "sites_core": 42,
+      "sites_guard": 2,
+      "cap": 24,
+      "mutation_core": {
+        "run": 24,
+        "killed": 9,
+        "survived": 15,
+        "timeouts": 0,
+        "rate": 0.375,
+        "ci95": [
+          0.212,
+          0.573
+        ]
+      },
+      "mutation_guard": {
+        "run": 0,
+        "killed": 0,
+        "survived": 0,
+        "timeouts": 0,
+        "rate": null,
+        "ci95": null
+      },
+      "mutation_all": {
+        "run": 24,
+        "killed": 9,
+        "survived": 15,
+        "timeouts": 0,
+        "rate": 0.375,
+        "ci95": [
+          0.212,
+          0.573
+        ]
+      },
+      "survivors": [
+        {
+          "operator": "AOR",
+          "line": 96,
+          "guard": false,
+          "segment": "a * mm",
+          "result": "survived"
+        },
+        {
+          "operator": "BOR",
+          "line": 30,
+          "guard": false,
+          "segment": "isinstance(F, (list, tuple)) and len(F) == 2 and all(isinstance(z, (int, float)) for z in F)",
+          "result": "survived"
+        },
+        {
+          "operator": "ROR",
+          "line": 42,
+          "guard": false,
+          "segment": "len(positional) <= 1",
+          "result": "survived"
+        },
+        {
+          "operator": "AOR",
+          "line": 69,
+          "guard": false,
+          "segment": "b1 * old + (1 - b1) * grad",
+          "result": "survived"
+        },
+        {
+          "operator": "BOR",
+          "line": 33,
+          "guard": false,
+          "segment": "isinstance(F, (list, tuple)) and isinstance(x, (list, tuple)) and len(F) == len(x)",
+          "result": "survived"
+        },
+        {
+          "operator": "ROR",
+          "line": 33,
+          "guard": false,
+          "segment": "len(F) == len(x)",
+          "result": "survived"
+        },
+        {
+          "operator": "CRP",
+          "line": 96,
+          "guard": false,
+          "segment": "0",
+          "result": "survived"
+        },
+        {
+          "operator": "ROR",
+          "line": 30,
+          "guard": false,
+          "segment": "len(F) == 2",
+          "result": "survived"
+        },
+        {
+          "operator": "AOR",
+          "line": 85,
+          "guard": false,
+          "segment": "alpha / math.sqrt(t)",
+          "result": "survived"
+        },
+        {
+          "operator": "CRP",
+          "line": 70,
+          "guard": false,
+          "segment": "1",
+          "result": "survived"
+        },
+        {
+          "operator": "ROR",
+          "line": 96,
+          "guard": false,
+          "segment": "vv <= 0",
+          "result": "survived"
+        },
+        {
+          "operator": "ROR",
+          "line": 73,
+          "guard": false,
+          "segment": "vv <= 0",
+          "result": "survived"
+        },
+        {
+          "operator": "CRP",
+          "line": 30,
+          "guard": false,
+          "segment": "2",
+          "result": "survived"
+        },
+        {
+          "operator": "ROR",
+          "line": 54,
+          "guard": false,
+          "segment": "len(positional) >= 2",
+          "result": "survived"
+        },
+        {
+          "operator": "AOR",
+          "line": 70,
+          "guard": false,
+          "segment": "b2 * old + (1 - b2) * grad * grad",
+          "result": "survived"
+        }
+      ],
+      "elapsed_s": 54.7,
+      "run_dir": "amsgrad_1796646271"
+    },
+    "mutation_core": 0.375,
+    "mutation_core_killed": 9,
+    "mutation_core_scored": 24,
+    "baseline_skipped": 0
+  },
+  {
+    "ref": "1602.04938",
+    "field": "interpretability",
+    "title": "\"Why Should I Trust You?\": Explaining the Predictions of Any Classifier",
+    "attempts": 5,
+    "elapsed": 248.4,
+    "tokens": 59989,
+    "run_dir": "lime_and_sp_lime_1796646519",
+    "api": "2/2",
+    "api_ok": true,
+    "demo": false,
+    "demo_applicable": true,
+    "tests": "7/10",
+    "n_passing": 7,
+    "n_total": 10,
+    "want": 9,
+    "coverage": 1.11,
+    "coverage_ok": true,
+    "all_green": false
+  }
+]
